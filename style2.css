@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+:root{
+    --ff-primary: "DM Sans", sans-serif;
+    --dk-purple-bg: #1F1346;
+    --dk-purple-card: #2F1C6A;
+    --neutral-5: #211F20;
+    --neutral-100: #FFFFFF; /*Generic Hostinger logo color*/
+    --primary-100: #B22852; /*Section 1 button hover */
+    --primary-200: #5024d1; /*Section 1 Blue text*/
+    --primary-250: #673DE6; /*Section 2 cards background color*/
+    --primary-300: #00b090; /*Check Green color*/
+    --neutral-250: #CBC8FF; /*Section 3 pill background color*/
+    --neutral-300: #1D1E20; /*Section 3 H2 color*/
+    --neutral-350: #6D7081; /*My account hover*/
+    --neutral-400: #fafbff; /*Hosting page background color*/
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: var(--ff-primary)
+}
+
+.first{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: var(--dk-purple-bg);
+    padding: 60px 20px;
+}
+
+.head-text{
+    text-align: center;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.host{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.host-upper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 32px;
+}
+
+.head-title{
+    color: var(--neutral-100);
+    border: 0;
+    margin: 0;
+    padding: 0;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    text-decoration: none;
+
+}
+
+.head-text{
+    color: var(--neutral-100);
+    font-size: 16px;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 1050px;
+    margin-top: 0;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+.squares{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 24px;
+    max-width: 1128px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+.square{
+    background-color: var(--dk-purple-card); 
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 16px;
+    border: 0;
+    border-radius: 20px;
+}
+
+.square p {
+    color: var(--neutral-100);
+    background-color: transparent;
+}
+
+.square-tl1{
+    color: var(--neutral-100);
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.icon1{
+    background-color: var(--primary-250);
+    font-size: 25px;
+    height: 40px;
+    width: 40px;
+    border-radius: 6px;
+}
+
+.icon1:hover{
+    background-color: var(--primary-200);
+    transition: background-color 0.3s ease;
+}
+
+.started-btn{
+    margin-top: 48px;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.inner-btn{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-decoration: none;
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.button{
+    padding-top: 11px;
+    padding-bottom: 11px;
+    padding-left: 47px;
+    padding-right: 47px;
+    background-color: var(--primary-200);
+    color: var(--neutral-100);
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    width: fit-content;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: var(--primary-100);
+}
+
+.gradient-1{
+    height: 200px;
+    background: #FAFBFF;
+    background: linear-gradient(180deg, rgba(250, 251, 255, 1) 0%, rgba(198, 193, 222, 1) 12%, rgba(178, 165, 209, 1) 23%, rgba(154, 140, 191, 1) 32%, rgba(126, 109, 168, 1) 42%, rgba(106, 80, 143, 1) 54%, rgba(91, 69, 130, 1) 62%, rgba(77, 58, 122, 1) 70%, rgba(61, 43, 105, 1) 78%, rgba(50, 30, 87, 1) 85%, rgba(31, 22, 77, 1) 92%, rgba(31, 19, 70, 1) 100%);
+}
+
+.gradient-2{
+    height: 200px;
+    background: #FAFBFF;
+    background: linear-gradient(0deg, rgba(250, 251, 255, 1) 0%, rgba(198, 193, 222, 1) 12%, rgba(178, 165, 209, 1) 23%, rgba(154, 140, 191, 1) 32%, rgba(126, 109, 168, 1) 42%, rgba(106, 80, 143, 1) 54%, rgba(91, 69, 130, 1) 62%, rgba(77, 58, 122, 1) 70%, rgba(61, 43, 105, 1) 78%, rgba(50, 30, 87, 1) 85%, rgba(31, 22, 77, 1) 92%, rgba(31, 19, 70, 1) 100%);
+}
+
+.kodee{
+    display: flex;
+    flex-direction: row;
+    color: var(--neutral-100);
+    background-color: var(--primary-250);
+    border-radius: 50px;
+    padding: 10px;
+    font-weight: 700;
+    font-size: 14px;
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    text-decoration: none;
+    gap: 10px;
+}
+
+.icon1-inside i{
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--neutral-100);                
+    border-radius: 8px;       
+    padding: 10px;            
+    display: inline-flex;    
+    align-items: center;
+    justify-content: center;
+    width: 40px;              
+    height: 40px;  
+}
+
+.kodee:hover{
+    background-color: var(--primary-200);
+    transition: background-color 0.3s ease;
+}
+
+/*
+==============================================================================
+RESPONSIVE FOR 'first' SECTION
+==============================================================================
+*/
+
+@media (min-width: 768px) {
+    .first {
+        padding: 80px 40px;
+    }
+    .squares {
+        flex-direction: row;
+        column-gap: 24px;
+    }
+    .square {
+        flex: 1;
+    }
+    .host-upper {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    /* Merged from second 768px media query */
+    .h-cards-two-cols{
+        padding: 62px 0 80px;
+    }
+    .h-grid{
+        max-width: 768px;
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+    .two-cols-left{
+        margin-bottom: 40px;
+        min-width: 440px;
+    }
+    .heading-wrapper{
+        margin-bottom: 24px;
+    }
+    .header-heading{
+        font-size: 28px;
+        line-height: 40px;
+    }
+    .button-wrapper{
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+    .button-inner{
+        margin: 0;
+        width: auto;
+    }
+    .bottom-text{
+        margin-bottom: 40px;
+    }
+}
+
+/*
+==============================================================================
+==============================================================================
+==============================================================================
+RESPONSIVE
+*/
+
+@media (min-width: 1630px){
+    .x-image{
+        height: 576px !important;
+        width: 880px !important;
+    }
+}
+
+
+@media (min-width: 1551px){
+    .h-grid{
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+}
+
+@media (min-width: 1367px){
+    .h-grid{
+        max-width: 1472px;
+        padding-left: 80px;
+        padding-right: 80px;
+    }
+    .two-cols-left{
+        width: 33.76%;
+    }
+    .two-cols-right{
+        max-width: 880px;
+    }
+}
+
+@media (min-width: 1025px){
+    .h-cards-two-cols{
+        padding: 36px 0 96px;
+    }
+    .h-grid{
+        -moz-column-gap: 24px;
+        column-gap: 24px;
+        max-width: 1208px;
+    }
+    .two-cols-wrapper{
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .two-cols-left{
+        max-width: 463px;
+        width: 40.43%;
+        margin-bottom: 0;
+    }
+    .heading-wrapper{
+        margin-bottom: 32px;
+    }
+    .header-overline{
+        font-size: 20px;
+        line-height: 32px;
+    }
+    .web{
+        font-size: 20px;
+        line-height: 32px;
+    }
+    .header-heading{
+        font-size: 36x;
+        font-size: 700;
+    }
+    .list-item2{
+        margin-bottom: 24px;
+    }
+    .promo{
+        align-items: flex-start;
+    }
+    .two-cols-right{
+        max-width: 616px;
+        min-width: 616px;
+        width: calc(100vh + 202px);
+    }
+    .bottom-text{
+        margin-bottom: 48px;
+    }
+    .bottom-content{
+        flex-direction: row;
+        gap: 16px;
+    }
+}
